@@ -28,7 +28,7 @@ Este registro documenta el uso de IA como asistente durante el desarrollo y como
 | Verificación realizada | Se comprobaron dimensiones (89 815 × 13 y 24 771 × 13), ausencia de NaN e infinitos, medianas del imputador iguales a las calculadas con `X_train` y ajuste del escalador con el conjunto de entrenamiento |
 | Corrección aplicada | No fue necesaria una corrección funcional: las comprobaciones del equipo pasaron |
 
-2\. Validación cruzada y comparación con la línea base
+## 2\. Validación cruzada y comparación con la línea base
 
 | Campo | Contenido |
 | :---- | :---- |
@@ -40,7 +40,7 @@ Este registro documenta el uso de IA como asistente durante el desarrollo y como
 | Verificación realizada | Se comprobó que ninguna persona apareciera simultáneamente en entrenamiento y validación dentro de cada una de las cinco particiones |
 | Corrección aplicada | El ejemplo sugerido utilizaba `pipeline_clasificacion`, nombre que no correspondía a la variable del notebook; el equipo lo sustituyó por `pipeline_modular` |
 
-3\. Guardar y recuperar el pipeline
+## 3\. Guardar y recuperar el pipeline
 
 | Campo | Contenido |
 | :---- | :---- |
@@ -52,7 +52,7 @@ Este registro documenta el uso de IA como asistente durante el desarrollo y como
 | Verificación realizada | Las 24 771 predicciones fueron idénticas después de guardar y cargar el pipeline (`array_equal` devolvió `True`) |
 | Corrección aplicada | Se utilizó el nombre real del objeto entrenado (`pipeline_modular`) en lugar del nombre ilustrativo `pipeline_clasificacion` |
 
-4\. Organización y revisión del trabajo final
+## 4\. Organización y revisión del trabajo final
 
 | Campo | Contenido |
 | :---- | :---- |

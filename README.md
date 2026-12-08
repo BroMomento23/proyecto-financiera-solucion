@@ -55,11 +55,13 @@ drive.mount('/content/drive')
 
 El ZIP crea una única carpeta `Mi unidad/proyecto_grupo2/`; no debe quedar otra carpeta `proyecto_grupo2` dentro de ella. Si ya descomprimió el ZIP, omita el comando `unzip`.
 
-Si el proyecto está en GitHub, puede clonarlo en `/content` en lugar de usar Drive:
+También puede clonarlo desde GitHub en `/content` en lugar de usar Drive. Conserve la carpeta de destino `/content/proyecto_grupo2`, que es la que busca el notebook:
 
 ```py
-!git clone https://github.com/<usuario>/proyecto_grupo2.git /content/proyecto_grupo2
+!git clone https://github.com/BroMomento23/proyecto-financiera-solucion.git /content/proyecto_grupo2
 ```
+
+El repositorio es privado: Colab pedirá autenticarse con una cuenta que tenga acceso. Si no desea configurar un token, use el ZIP del Paso 1.
 
 **Paso 2\. Entrar a la carpeta.** En una celda de Colab:
 
@@ -188,7 +190,7 @@ proyecto_grupo2/
 ├── datos_web/              instantánea del IPC del INEI
 ├── modelos/                pipeline guardado con joblib
 ├── salida/                 dataset integrado, informe y logs
-└── docs/                   informe ejecutivo (PDF) y presentación (PPTX/PDF)
+└── docs/                   informe ejecutivo y presentación (PDF)
 ```
 
 &nbsp;
