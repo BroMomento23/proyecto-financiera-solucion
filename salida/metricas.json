@@ -1,0 +1,120 @@
+{
+    "fecha_ejecucion": "2026-12-08T00:57:22",
+    "anio_prueba": 2025,
+    "columnas_modelo": {
+        "crudas": [
+            "anio",
+            "p501",
+            "p505",
+            "p520"
+        ],
+        "numericas": [
+            "anio",
+            "horas_habituales",
+            "horas_no_informadas"
+        ],
+        "categoricas": [
+            "condicion_laboral",
+            "ocupacion"
+        ]
+    },
+    "cifras_control": {
+        "filas_enaho": 342481,
+        "filas_longitudinal": 1712405,
+        "filas_poblacion": 123584,
+        "alcanzan_umbral": 53983,
+        "ingreso_nominal_total": 199943161.96,
+        "filas_entrenamiento": 89815,
+        "filas_prueba": 24771,
+        "personas_compartidas_retiradas": 4981
+    },
+    "validacion_cruzada": [
+        {
+            "modelo": "linea_base",
+            "metrica": "accuracy",
+            "promedio": 0.5790680843957022,
+            "desv_est": 0.0015915776075937254
+        },
+        {
+            "modelo": "linea_base",
+            "metrica": "precision",
+            "promedio": 0.0,
+            "desv_est": 0.0
+        },
+        {
+            "modelo": "linea_base",
+            "metrica": "recall",
+            "promedio": 0.0,
+            "desv_est": 0.0
+        },
+        {
+            "modelo": "linea_base",
+            "metrica": "f1",
+            "promedio": 0.0,
+            "desv_est": 0.0
+        },
+        {
+            "modelo": "linea_base",
+            "metrica": "roc_auc",
+            "promedio": 0.5,
+            "desv_est": 0.0
+        },
+        {
+            "modelo": "modelo",
+            "metrica": "accuracy",
+            "promedio": 0.7736346935367143,
+            "desv_est": 0.002083694272055148
+        },
+        {
+            "modelo": "modelo",
+            "metrica": "precision",
+            "promedio": 0.792578753586301,
+            "desv_est": 0.0073536952831285566
+        },
+        {
+            "modelo": "modelo",
+            "metrica": "recall",
+            "promedio": 0.6262137026829013,
+            "desv_est": 0.004511190536878843
+        },
+        {
+            "modelo": "modelo",
+            "metrica": "f1",
+            "promedio": 0.6996007349317821,
+            "desv_est": 0.0019127429800592454
+        },
+        {
+            "modelo": "modelo",
+            "metrica": "roc_auc",
+            "promedio": 0.8372263896274512,
+            "desv_est": 0.002337678090295043
+        }
+    ],
+    "prueba": {
+        "accuracy": 0.75305801138428,
+        "precision": 0.8002735978112175,
+        "recall": 0.6431833558863329,
+        "f1": 0.7131804754536503,
+        "roc_auc": 0.8275276517681694,
+        "matriz_confusion": [
+            [
+                11049,
+                1898
+            ],
+            [
+                4219,
+                7605
+            ]
+        ],
+        "observaciones": 24771
+    },
+    "fuentes": {
+        "ipc_inei": "ipc_nacional_inei_20261112.xlsx",
+        "bcrp": "bcrp_PM05217PA_20261115.json"
+    },
+    "versiones": {
+        "python": "3.13.18",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.6.1"
+    }
+}

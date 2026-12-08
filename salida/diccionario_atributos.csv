@@ -1,0 +1,9 @@
+﻿atributo,origen,tipo,hipotesis,uso
+anio,anio,Numérico,Las condiciones económicas y laborales cambian entre años; tratado como número permite proyectar a un año no visto (2025).,Modelo
+condicion_laboral,p501,Categórico,Quien trabajó en la semana de referencia tiene un ingreso más regular y mayor probabilidad de alcanzar el umbral.,Modelo
+ocupacion,p505,Categórico,La ocupación concreta es la señal más directa del nivel de ingreso; los códigos con menos de 30 casos en el entrenamiento se agrupan en su gran grupo para no crear categorías inestables.,Modelo
+horas_habituales,p520,Numérico,Más horas habituales de trabajo se asocian con un ingreso mensual mayor. Se completa con la mediana de su grupo ocupacional.,Modelo
+horas_no_informadas,p520,Binario,"No informar las horas refleja un tipo de empleo distinto y, por tanto, otro perfil de ingreso.",Modelo
+grupo_ocupacional,p505,Categórico,Los grandes grupos ocupacionales tienen perfiles de ingreso distintos y son segmentos que el área comercial puede usar.,"Auxiliar: segmentos del informe, imputación de horas y agrupación de ocupaciones raras"
+ocupacion_detallada,p505,Categórico,La ocupación específica aporta más detalle que el gran grupo.,"Reemplazado por ocupacion: 317 códigos, 151 con menos de 30 casos"
+subgrupo_ocupacional,p505,Categórico,Una clasificación intermedia podría separar perfiles dentro de un mismo gran grupo.,Descartado: ocupacion ya conserva el detalle de los códigos frecuentes

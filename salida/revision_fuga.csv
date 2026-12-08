@@ -1,0 +1,18 @@
+﻿variable,decision,justificacion
+anio,Incluir,Contexto temporal conocido al momento de predecir
+condicion_laboral,Incluir,Derivado de p501; no interviene en el objetivo
+ocupacion,Incluir,Derivado de p505; no interviene en el objetivo
+horas_habituales,Incluir,Derivado de p520; no interviene en el objetivo
+horas_no_informadas,Incluir,Indicador de ausencia de p520
+grupo_ocupacional,Auxiliar,Derivado de p505; segmentos del informe e imputación
+ocupacion_detallada,Descartar,Sin fuga; reemplazado por ocupacion
+subgrupo_ocupacional,Descartar,Sin fuga; ocupacion ya conserva el detalle
+p522a,Descartar,Sin fuga; solo existe en 2021 y 2022
+factor_pago,Excluir por fuga,Sale de p523 y multiplica el ingreso que define el objetivo
+p523,Excluir por fuga,Frecuencia de pago: participa en la conversión del ingreso
+p524a1,Excluir por fuga,Importe declarado con el que se construye el objetivo
+ingreso_mensual_estimado,Excluir por fuga,Derivado del ingreso declarado
+ingreso_mensual_2025,Excluir por fuga,Determina la variable objetivo
+IPC_promedio_anual,Excluir por fuga,Participa en el cálculo del objetivo
+factor_actualizacion,Excluir por fuga,Participa en el cálculo del objetivo
+numper,Excluir,Identificador de la persona; solo se usa para agrupar

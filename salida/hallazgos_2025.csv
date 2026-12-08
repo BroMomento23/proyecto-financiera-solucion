@@ -1,0 +1,6 @@
+﻿id,tipo,titular,descripcion,valor_actual,valor_base,unidad,variacion,unidad_variacion,comparacion,relevancia,inflacion_bcrp,grupo,nombre_grupo,grupo_alto,porcentaje_alto,grupo_bajo,porcentaje_bajo,al_final,auc,auc_base
+proporcion_umbral,Variación,True,Personas con ingreso igual o mayor a S/ 1 500,47.73,44.76,%,2.97,pp,2024,2.97,,,,,,,,,,
+ingreso_mediano,Variación,False,Ingreso mensual mediano en soles constantes del año base,1380.0,1319.15,S/,4.61,%,2024,4.61,1.5,,,,,,,,,
+contribucion_grupo,Contribución,False,Grupo que más explica el cambio: Trabajadores no calificados,1.45,2.97,pp,48.91,% del cambio,cambio total 2024-2025,1.45,,9,Trabajadores no calificados,,,,,,,
+brecha_grupos,Ranking,False,Brecha entre Profesionales científicos e intelectuales y Trabajadores de servicios y vendedores,66.08,65.28,pp,0.79,pp,2024,0.79,,,,2,88.44,5,22.36,,,
+modelo,Comparación con línea base,False,Capacidad del modelo para identificar a quien alcanza el umbral,64.32,0.0,% identificado,64.32,pp,línea base (clase más frecuente),32.75,,,,,,,,True,0.8275,0.5

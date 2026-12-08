@@ -1,0 +1,177 @@
+2026-12-02 18:44:27 | INFO    | preparar | Inicio del proceso con config.json
+2026-12-02 18:44:27 | INFO    | preparar | Carpetas de trabajo verificadas: datos, datos_api, datos_web, modelos, salida
+2026-12-02 18:44:29 | INFO    | extraccion | ENAHO leída de la extracción guardada: enaho_variables_seleccionadas.parquet
+2026-12-02 18:44:29 | INFO    | preparar | ENAHO cargada: 342481 filas, 28 columnas
+2026-12-02 18:44:29 | INFO    | preparar | Control filas_enaho: 342481 (cuadra)
+2026-12-02 18:44:29 | INFO    | extraccion | IPC del INEI leído de la instantánea: ipc_nacional_inei_20261112.xlsx
+2026-12-02 18:44:31 | INFO    | preparar | IPC 2021: promedio 96.6572, factor 1.194440
+2026-12-02 18:44:31 | INFO    | preparar | IPC 2022: promedio 104.7132, factor 1.102548
+2026-12-02 18:44:31 | INFO    | preparar | IPC 2023: promedio 111.4730, factor 1.035688
+2026-12-02 18:44:31 | INFO    | preparar | IPC 2024: promedio 113.7749, factor 1.014734
+2026-12-02 18:44:31 | INFO    | preparar | IPC 2025: promedio 115.4513, factor 1.000000
+2026-12-02 18:44:31 | INFO    | extraccion | Serie PM05217PA leída de la instantánea bcrp_PM05217PA_20261115.json (consulta del 2026-11-15)
+2026-12-02 18:44:31 | INFO    | preparar | Contraste INEI-BCRP: 4 años unidos, diferencia máxima 0.457 pp
+2026-12-02 18:44:31 | INFO    | preparar | Control filas_longitudinal: 1712405 (cuadra)
+2026-12-02 18:44:31 | INFO    | preparar | Unión con el IPC validada: 1712405 filas, ninguna sin factor
+2026-12-02 18:44:32 | INFO    | preparar | Control filas_poblacion: 123584 (cuadra)
+2026-12-02 18:44:32 | INFO    | preparar | Control alcanzan_umbral: 53983 (cuadra)
+2026-12-02 18:44:32 | INFO    | preparar | Control ingreso_nominal_total: 199943161.96 (cuadra)
+2026-12-02 18:44:32 | INFO    | preparar | Dataset integrado guardado: 123584 filas en salida/dataset_integrado.parquet
+2026-12-02 18:44:32 | INFO    | preparar | Personas presentes en 2025 retiradas del entrenamiento: 4981
+2026-12-02 18:44:32 | INFO    | preparar | Control filas_entrenamiento: 89815 (cuadra)
+2026-12-02 18:44:32 | INFO    | preparar | Control filas_prueba: 24771 (cuadra)
+2026-12-02 18:45:01 | INFO    | preparar | Validación cruzada accuracy  | línea base 0.5791 | modelo 0.7736
+2026-12-02 18:45:01 | INFO    | preparar | Validación cruzada f1        | línea base 0.0000 | modelo 0.6996
+2026-12-02 18:45:01 | INFO    | preparar | Validación cruzada precision | línea base 0.0000 | modelo 0.7926
+2026-12-02 18:45:01 | INFO    | preparar | Validación cruzada recall    | línea base 0.0000 | modelo 0.6262
+2026-12-02 18:45:01 | INFO    | preparar | Validación cruzada roc_auc   | línea base 0.5000 | modelo 0.8372
+2026-12-02 18:45:10 | INFO    | preparar | Prueba 2025: accuracy 0.7531, recall 0.6432, ROC-AUC 0.8275 (24771 observaciones)
+2026-12-02 18:45:10 | INFO    | preparar | Pipeline guardado en modelos/pipeline_clasificacion_financiera.joblib y verificado al recargarlo
+2026-12-02 18:45:10 | INFO    | preparar | Métricas guardadas en salida/metricas.json
+2026-12-02 18:45:10 | INFO    | preparar | Proceso terminado
+2026-12-04 02:56:20 | INFO    | preparar | Inicio del proceso con config.json
+2026-12-04 02:56:20 | INFO    | preparar | Carpetas de trabajo verificadas: datos, datos_api, datos_web, modelos, salida
+2026-12-04 02:56:22 | INFO    | extraccion | ENAHO leída de la extracción guardada: enaho_variables_seleccionadas.parquet
+2026-12-04 02:56:22 | INFO    | preparar | ENAHO cargada: 342481 filas, 28 columnas
+2026-12-04 02:56:22 | INFO    | preparar | Control filas_enaho: 342481 (cuadra)
+2026-12-04 02:56:23 | INFO    | extraccion | IPC del INEI leído de la instantánea: ipc_nacional_inei_20261112.xlsx
+2026-12-04 02:56:24 | INFO    | preparar | IPC 2021: promedio 96.6572, factor 1.194440
+2026-12-04 02:56:24 | INFO    | preparar | IPC 2022: promedio 104.7132, factor 1.102548
+2026-12-04 02:56:24 | INFO    | preparar | IPC 2023: promedio 111.4730, factor 1.035688
+2026-12-04 02:56:24 | INFO    | preparar | IPC 2024: promedio 113.7749, factor 1.014734
+2026-12-04 02:56:24 | INFO    | preparar | IPC 2025: promedio 115.4513, factor 1.000000
+2026-12-04 02:56:24 | INFO    | extraccion | Serie PM05217PA leída de la instantánea bcrp_PM05217PA_20261115.json (consulta del 2026-11-15)
+2026-12-04 02:56:24 | INFO    | preparar | Contraste INEI-BCRP: 4 años unidos, diferencia máxima 0.457 pp
+2026-12-04 02:56:25 | INFO    | preparar | Control filas_longitudinal: 1712405 (cuadra)
+2026-12-04 02:56:25 | INFO    | preparar | Unión con el IPC validada: 1712405 filas, ninguna sin factor
+2026-12-04 02:56:26 | INFO    | preparar | Control filas_poblacion: 123584 (cuadra)
+2026-12-04 02:56:26 | INFO    | preparar | Control alcanzan_umbral: 53983 (cuadra)
+2026-12-04 02:56:26 | INFO    | preparar | Control ingreso_nominal_total: 199943161.96 (cuadra)
+2026-12-04 02:56:26 | INFO    | preparar | Dataset integrado guardado: 123584 filas en salida/dataset_integrado.parquet
+2026-12-04 02:56:26 | INFO    | preparar | Personas presentes en 2025 retiradas del entrenamiento: 4981
+2026-12-04 02:56:26 | INFO    | preparar | Control filas_entrenamiento: 89815 (cuadra)
+2026-12-04 02:56:26 | INFO    | preparar | Control filas_prueba: 24771 (cuadra)
+2026-12-04 02:56:56 | INFO    | preparar | Validación cruzada accuracy  | línea base 0.5791 | modelo 0.7736
+2026-12-04 02:56:56 | INFO    | preparar | Validación cruzada f1        | línea base 0.0000 | modelo 0.6996
+2026-12-04 02:56:56 | INFO    | preparar | Validación cruzada precision | línea base 0.0000 | modelo 0.7926
+2026-12-04 02:56:56 | INFO    | preparar | Validación cruzada recall    | línea base 0.0000 | modelo 0.6262
+2026-12-04 02:56:56 | INFO    | preparar | Validación cruzada roc_auc   | línea base 0.5000 | modelo 0.8372
+2026-12-04 02:57:03 | INFO    | preparar | Prueba 2025: accuracy 0.7531, recall 0.6432, ROC-AUC 0.8275 (24771 observaciones)
+2026-12-04 02:57:03 | INFO    | preparar | Pipeline guardado en modelos/pipeline_clasificacion_financiera.joblib y verificado al recargarlo
+2026-12-04 02:57:04 | INFO    | preparar | Métricas guardadas en salida/metricas.json
+2026-12-04 02:57:04 | INFO    | preparar | Proceso terminado
+2026-12-08 00:40:23 | INFO    | preparar | Inicio del proceso con config.json
+2026-12-08 00:40:24 | INFO    | preparar | Carpetas de trabajo verificadas: datos, datos_api, datos_web, modelos, salida
+2026-12-08 00:40:26 | INFO    | extraccion | ENAHO leída de la extracción guardada: enaho_variables_seleccionadas.parquet
+2026-12-08 00:40:26 | INFO    | preparar | ENAHO cargada: 342481 filas, 28 columnas
+2026-12-08 00:40:26 | INFO    | preparar | Control filas_enaho: 342481 (cuadra)
+2026-12-08 00:40:26 | INFO    | extraccion | IPC del INEI leído de la instantánea: ipc_nacional_inei_20261112.xlsx
+2026-12-08 00:40:27 | INFO    | preparar | IPC 2021: promedio 96.6572, factor 1.194440
+2026-12-08 00:40:27 | INFO    | preparar | IPC 2022: promedio 104.7132, factor 1.102548
+2026-12-08 00:40:27 | INFO    | preparar | IPC 2023: promedio 111.4730, factor 1.035688
+2026-12-08 00:40:27 | INFO    | preparar | IPC 2024: promedio 113.7749, factor 1.014734
+2026-12-08 00:40:27 | INFO    | preparar | IPC 2025: promedio 115.4513, factor 1.000000
+2026-12-08 00:40:28 | INFO    | extraccion | Serie PM05217PA leída de la instantánea bcrp_PM05217PA_20261115.json (consulta del 2026-11-15)
+2026-12-08 00:40:28 | INFO    | preparar | Contraste INEI-BCRP: 4 años unidos, diferencia máxima 0.457 pp
+2026-12-08 00:40:28 | INFO    | preparar | Control filas_longitudinal: 1712405 (cuadra)
+2026-12-08 00:40:29 | INFO    | preparar | Unión con el IPC validada: 1712405 filas, ninguna sin factor
+2026-12-08 00:40:29 | INFO    | preparar | Control filas_poblacion: 123584 (cuadra)
+2026-12-08 00:40:29 | INFO    | preparar | Control alcanzan_umbral: 53983 (cuadra)
+2026-12-08 00:40:29 | INFO    | preparar | Control ingreso_nominal_total: 199943161.96 (cuadra)
+2026-12-08 00:40:30 | INFO    | preparar | Dataset integrado guardado: 123584 filas en salida/dataset_integrado.parquet
+2026-12-08 00:40:30 | INFO    | preparar | Personas presentes en 2025 retiradas del entrenamiento: 4981
+2026-12-08 00:40:30 | INFO    | preparar | Control filas_entrenamiento: 89815 (cuadra)
+2026-12-08 00:40:30 | INFO    | preparar | Control filas_prueba: 24771 (cuadra)
+2026-12-08 00:41:13 | INFO    | preparar | Validación cruzada accuracy  | línea base 0.5791 | modelo 0.7736
+2026-12-08 00:41:13 | INFO    | preparar | Validación cruzada f1        | línea base 0.0000 | modelo 0.6996
+2026-12-08 00:41:13 | INFO    | preparar | Validación cruzada precision | línea base 0.0000 | modelo 0.7926
+2026-12-08 00:41:13 | INFO    | preparar | Validación cruzada recall    | línea base 0.0000 | modelo 0.6262
+2026-12-08 00:41:13 | INFO    | preparar | Validación cruzada roc_auc   | línea base 0.5000 | modelo 0.8372
+2026-12-08 00:41:24 | INFO    | preparar | Prueba 2025: accuracy 0.7531, recall 0.6432, ROC-AUC 0.8275 (24771 observaciones)
+2026-12-08 00:41:25 | INFO    | preparar | Pipeline guardado en modelos/pipeline_clasificacion_financiera.joblib y verificado al recargarlo
+2026-12-08 00:41:26 | INFO    | preparar | Métricas guardadas en salida/metricas.json
+2026-12-08 00:41:26 | INFO    | preparar | Proceso terminado
+2026-12-08 00:48:51 | INFO    | preparar | Inicio del proceso con config.json
+2026-12-08 00:48:51 | INFO    | preparar | Carpetas de trabajo verificadas: datos, datos_api, datos_web, modelos, salida
+2026-12-08 00:48:52 | INFO    | extraccion | ENAHO leída de la extracción guardada: enaho_variables_seleccionadas.parquet
+2026-12-08 00:48:52 | INFO    | preparar | ENAHO cargada: 342481 filas, 28 columnas
+2026-12-08 00:48:52 | INFO    | preparar | Control filas_enaho: 342481 (cuadra)
+2026-12-08 00:48:52 | INFO    | extraccion | IPC del INEI leído de la instantánea: ipc_nacional_inei_20261112.xlsx
+2026-12-08 00:48:52 | INFO    | preparar | IPC 2021: promedio 96.6572, factor 1.194440
+2026-12-08 00:48:52 | INFO    | preparar | IPC 2022: promedio 104.7132, factor 1.102548
+2026-12-08 00:48:52 | INFO    | preparar | IPC 2023: promedio 111.4730, factor 1.035688
+2026-12-08 00:48:52 | INFO    | preparar | IPC 2024: promedio 113.7749, factor 1.014734
+2026-12-08 00:48:52 | INFO    | preparar | IPC 2025: promedio 115.4513, factor 1.000000
+2026-12-08 00:48:52 | INFO    | extraccion | Serie PM05217PA leída de la instantánea bcrp_PM05217PA_20261115.json (consulta del 2026-11-15)
+2026-12-08 00:48:52 | INFO    | preparar | Contraste INEI-BCRP: 4 años unidos, diferencia máxima 0.457 pp
+2026-12-08 00:48:53 | INFO    | preparar | Control filas_longitudinal: 1712405 (cuadra)
+2026-12-08 00:48:53 | INFO    | preparar | Unión con el IPC validada: 1712405 filas, ninguna sin factor
+2026-12-08 00:48:54 | INFO    | preparar | Control filas_poblacion: 123584 (cuadra)
+2026-12-08 00:48:54 | INFO    | preparar | Control alcanzan_umbral: 53983 (cuadra)
+2026-12-08 00:48:54 | INFO    | preparar | Control ingreso_nominal_total: 199943161.96 (cuadra)
+2026-12-08 00:48:54 | INFO    | preparar | Dataset integrado guardado: 123584 filas en salida/dataset_integrado.parquet
+2026-12-08 00:48:55 | INFO    | preparar | Personas presentes en 2025 retiradas del entrenamiento: 4981
+2026-12-08 00:48:55 | INFO    | preparar | Control filas_entrenamiento: 89815 (cuadra)
+2026-12-08 00:48:55 | INFO    | preparar | Control filas_prueba: 24771 (cuadra)
+2026-12-08 00:53:14 | INFO    | preparar | Inicio del proceso con config.json
+2026-12-08 00:53:14 | INFO    | preparar | Carpetas de trabajo verificadas: datos, datos_api, datos_web, modelos, salida
+2026-12-08 00:53:15 | INFO    | extraccion | ENAHO leída de la extracción guardada: enaho_variables_seleccionadas.parquet
+2026-12-08 00:53:15 | INFO    | preparar | ENAHO cargada: 342481 filas, 28 columnas
+2026-12-08 00:53:15 | INFO    | preparar | Control filas_enaho: 342481 (cuadra)
+2026-12-08 00:53:15 | INFO    | extraccion | IPC del INEI leído de la instantánea: ipc_nacional_inei_20261112.xlsx
+2026-12-08 00:53:15 | INFO    | preparar | IPC 2021: promedio 96.6572, factor 1.194440
+2026-12-08 00:53:15 | INFO    | preparar | IPC 2022: promedio 104.7132, factor 1.102548
+2026-12-08 00:53:15 | INFO    | preparar | IPC 2023: promedio 111.4730, factor 1.035688
+2026-12-08 00:53:15 | INFO    | preparar | IPC 2024: promedio 113.7749, factor 1.014734
+2026-12-08 00:53:15 | INFO    | preparar | IPC 2025: promedio 115.4513, factor 1.000000
+2026-12-08 00:53:15 | INFO    | extraccion | Serie PM05217PA leída de la instantánea bcrp_PM05217PA_20261115.json (consulta del 2026-11-15)
+2026-12-08 00:53:15 | INFO    | preparar | Contraste INEI-BCRP: 4 años unidos, diferencia máxima 0.457 pp
+2026-12-08 00:53:16 | INFO    | preparar | Control filas_longitudinal: 1712405 (cuadra)
+2026-12-08 00:53:17 | INFO    | preparar | Unión con el IPC validada: 1712405 filas, ninguna sin factor
+2026-12-08 00:53:18 | INFO    | preparar | Control filas_poblacion: 123584 (cuadra)
+2026-12-08 00:53:18 | INFO    | preparar | Control alcanzan_umbral: 53983 (cuadra)
+2026-12-08 00:53:18 | INFO    | preparar | Control ingreso_nominal_total: 199943161.96 (cuadra)
+2026-12-08 00:53:19 | INFO    | preparar | Dataset integrado guardado: 123584 filas en salida/dataset_integrado.parquet
+2026-12-08 00:53:19 | INFO    | preparar | Personas presentes en 2025 retiradas del entrenamiento: 4981
+2026-12-08 00:53:19 | INFO    | preparar | Control filas_entrenamiento: 89815 (cuadra)
+2026-12-08 00:53:19 | INFO    | preparar | Control filas_prueba: 24771 (cuadra)
+2026-12-08 00:54:02 | INFO    | preparar | Validación cruzada accuracy  | línea base 0.5791 | modelo 0.7736
+2026-12-08 00:54:02 | INFO    | preparar | Validación cruzada f1        | línea base 0.0000 | modelo 0.6996
+2026-12-08 00:54:02 | INFO    | preparar | Validación cruzada precision | línea base 0.0000 | modelo 0.7926
+2026-12-08 00:54:02 | INFO    | preparar | Validación cruzada recall    | línea base 0.0000 | modelo 0.6262
+2026-12-08 00:54:02 | INFO    | preparar | Validación cruzada roc_auc   | línea base 0.5000 | modelo 0.8372
+2026-12-08 00:54:14 | INFO    | preparar | Prueba 2025: accuracy 0.7531, recall 0.6432, ROC-AUC 0.8275 (24771 observaciones)
+2026-12-08 00:54:14 | INFO    | preparar | Pipeline guardado en modelos/pipeline_clasificacion_financiera.joblib y verificado al recargarlo
+2026-12-08 00:54:14 | INFO    | preparar | Métricas guardadas en salida/metricas.json
+2026-12-08 00:54:14 | INFO    | preparar | Proceso terminado
+2026-12-08 00:56:12 | INFO    | preparar | Inicio del proceso con config.json
+2026-12-08 00:56:12 | INFO    | preparar | Carpetas de trabajo verificadas: datos, datos_api, datos_web, modelos, salida
+2026-12-08 00:56:12 | INFO    | extraccion | ENAHO leída de la extracción guardada: enaho_variables_seleccionadas.parquet
+2026-12-08 00:56:12 | INFO    | preparar | ENAHO cargada: 342481 filas, 28 columnas
+2026-12-08 00:56:12 | INFO    | preparar | Control filas_enaho: 342481 (cuadra)
+2026-12-08 00:56:12 | INFO    | extraccion | IPC del INEI leído de la instantánea: ipc_nacional_inei_20261112.xlsx
+2026-12-08 00:56:13 | INFO    | preparar | IPC 2021: promedio 96.6572, factor 1.194440
+2026-12-08 00:56:13 | INFO    | preparar | IPC 2022: promedio 104.7132, factor 1.102548
+2026-12-08 00:56:13 | INFO    | preparar | IPC 2023: promedio 111.4730, factor 1.035688
+2026-12-08 00:56:13 | INFO    | preparar | IPC 2024: promedio 113.7749, factor 1.014734
+2026-12-08 00:56:13 | INFO    | preparar | IPC 2025: promedio 115.4513, factor 1.000000
+2026-12-08 00:56:13 | INFO    | extraccion | Serie PM05217PA leída de la instantánea bcrp_PM05217PA_20261115.json (consulta del 2026-11-15)
+2026-12-08 00:56:13 | INFO    | preparar | Contraste INEI-BCRP: 4 años unidos, diferencia máxima 0.457 pp
+2026-12-08 00:56:13 | INFO    | preparar | Control filas_longitudinal: 1712405 (cuadra)
+2026-12-08 00:56:14 | INFO    | preparar | Unión con el IPC validada: 1712405 filas, ninguna sin factor
+2026-12-08 00:56:15 | INFO    | preparar | Control filas_poblacion: 123584 (cuadra)
+2026-12-08 00:56:15 | INFO    | preparar | Control alcanzan_umbral: 53983 (cuadra)
+2026-12-08 00:56:15 | INFO    | preparar | Control ingreso_nominal_total: 199943161.96 (cuadra)
+2026-12-08 00:56:15 | INFO    | preparar | Dataset integrado guardado: 123584 filas en salida/dataset_integrado.parquet
+2026-12-08 00:56:15 | INFO    | preparar | Personas presentes en 2025 retiradas del entrenamiento: 4981
+2026-12-08 00:56:15 | INFO    | preparar | Control filas_entrenamiento: 89815 (cuadra)
+2026-12-08 00:56:15 | INFO    | preparar | Control filas_prueba: 24771 (cuadra)
+2026-12-08 00:57:07 | INFO    | preparar | Validación cruzada accuracy  | línea base 0.5791 | modelo 0.7736
+2026-12-08 00:57:07 | INFO    | preparar | Validación cruzada f1        | línea base 0.0000 | modelo 0.6996
+2026-12-08 00:57:07 | INFO    | preparar | Validación cruzada precision | línea base 0.0000 | modelo 0.7926
+2026-12-08 00:57:07 | INFO    | preparar | Validación cruzada recall    | línea base 0.0000 | modelo 0.6262
+2026-12-08 00:57:07 | INFO    | preparar | Validación cruzada roc_auc   | línea base 0.5000 | modelo 0.8372
+2026-12-08 00:57:22 | INFO    | preparar | Prueba 2025: accuracy 0.7531, recall 0.6432, ROC-AUC 0.8275 (24771 observaciones)
+2026-12-08 00:57:22 | INFO    | preparar | Pipeline guardado en modelos/pipeline_clasificacion_financiera.joblib y verificado al recargarlo
+2026-12-08 00:57:22 | INFO    | preparar | Métricas guardadas en salida/metricas.json
+2026-12-08 00:57:22 | INFO    | preparar | Proceso terminado

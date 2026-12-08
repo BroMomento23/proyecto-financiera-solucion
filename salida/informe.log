@@ -1,0 +1,49 @@
+2026-12-02 18:45:15 | INFO    | informe | Inicio del informe del periodo 2025
+2026-12-02 18:45:15 | INFO    | informe | Dataset integrado leído: 123584 filas; periodo 2025 frente a 2024
+2026-12-02 18:45:15 | INFO    | informe | Control: los aportes por grupo suman el cambio total (2.97 pp)
+2026-12-02 18:45:15 | INFO    | informe | Hallazgos: 5 calculados, 5 en el informe
+2026-12-02 18:45:15 | INFO    | informe | Redacción con Gemini (Google), modelo gemini-3.5-flash-lite
+2026-12-02 18:45:23 | INFO    | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-02 18:45:24 | INFO    | httpx | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 18:45:24 | INFO    | insights | Resumen redactado por la IA y verificado (intento 1)
+2026-12-02 18:45:24 | INFO    | informe | Resumen: ia (Respuesta verificada: todas las cifras están en los hallazgos)
+2026-12-02 18:45:25 | INFO    | informe | Informe guardado en salida/informe_2025.md
+2026-12-02 18:45:25 | INFO    | informe | Informe terminado
+2026-12-04 02:57:13 | INFO    | informe | Inicio del informe del periodo 2025
+2026-12-04 02:57:14 | INFO    | informe | Dataset integrado leído: 123584 filas; periodo 2025 frente a 2024
+2026-12-04 02:57:14 | INFO    | informe | Control: los aportes por grupo suman el cambio total (2.97 pp)
+2026-12-04 02:57:14 | INFO    | informe | Hallazgos: 5 calculados, 5 en el informe
+2026-12-04 02:57:14 | INFO    | informe | Redacción con Gemini (Google), modelo gemini-3.5-flash-lite
+2026-12-04 02:57:17 | INFO    | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-04 02:57:20 | INFO    | httpx | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-04 02:57:20 | INFO    | insights | Resumen redactado por la IA y verificado (intento 1)
+2026-12-04 02:57:21 | INFO    | informe | Resumen: ia (Respuesta verificada: todas las cifras están en los hallazgos)
+2026-12-04 02:57:22 | INFO    | informe | Informe guardado en salida/informe_2025.md
+2026-12-04 02:57:22 | INFO    | informe | Informe terminado
+2026-12-08 00:41:33 | INFO    | informe | Inicio del informe del periodo 2025
+2026-12-08 00:41:35 | INFO    | informe | Dataset integrado leído: 123584 filas; periodo 2025 frente a 2024
+2026-12-08 00:41:35 | INFO    | informe | Control: los aportes por grupo suman el cambio total (2.97 pp)
+2026-12-08 00:41:35 | INFO    | informe | Hallazgos: 5 calculados, 5 en el informe
+2026-12-08 00:41:36 | INFO    | informe | Redacción con Gemini (Google), modelo gemini-3.5-flash-lite
+2026-12-08 00:41:42 | INFO    | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-08 00:41:43 | INFO    | httpx | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-08 00:41:43 | INFO    | insights | Resumen redactado por la IA y verificado (intento 1)
+2026-12-08 00:41:43 | INFO    | informe | Resumen: ia (Respuesta verificada: todas las cifras están en los hallazgos)
+2026-12-08 00:41:45 | INFO    | informe | Informe guardado en salida/informe_2025.md
+2026-12-08 00:41:45 | INFO    | informe | Informe terminado
+2026-12-08 00:49:36 | INFO    | informe | Inicio del informe del periodo 2025
+2026-12-08 00:49:37 | INFO    | informe | Dataset integrado leído: 123584 filas; periodo 2025 frente a 2024
+2026-12-08 00:49:37 | INFO    | informe | Control: los aportes por grupo suman el cambio total (2.97 pp)
+2026-12-08 00:49:37 | INFO    | informe | Hallazgos: 5 calculados, 5 en el informe
+2026-12-08 00:49:37 | INFO    | informe | Redacción con Gemini (Google), modelo gemini-3.5-flash-lite
+2026-12-08 00:57:31 | INFO    | informe | Inicio del informe del periodo 2025
+2026-12-08 00:57:32 | INFO    | informe | Dataset integrado leído: 123584 filas; periodo 2025 frente a 2024
+2026-12-08 00:57:33 | INFO    | informe | Control: los aportes por grupo suman el cambio total (2.97 pp)
+2026-12-08 00:57:33 | INFO    | informe | Hallazgos: 5 calculados, 5 en el informe
+2026-12-08 00:57:33 | INFO    | informe | Redacción con Gemini (Google), modelo gemini-3.5-flash-lite
+2026-12-08 00:57:39 | INFO    | google_genai.models | AFC is enabled with max remote calls: 10.
+2026-12-08 00:57:40 | INFO    | httpx | HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-08 00:57:40 | INFO    | insights | Resumen redactado por la IA y verificado (intento 1)
+2026-12-08 00:57:41 | INFO    | informe | Resumen: ia (Respuesta verificada: todas las cifras están en los hallazgos)
+2026-12-08 00:57:43 | INFO    | informe | Informe guardado en salida/informe_2025.md
+2026-12-08 00:57:43 | INFO    | informe | Informe terminado

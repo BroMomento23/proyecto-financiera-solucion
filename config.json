@@ -1,0 +1,107 @@
+{
+    "proyecto": {
+        "nombre": "Financiera Solución",
+        "periodo": [2021, 2025],
+        "anio_base_ipc": 2025,
+        "anio_prueba": 2025,
+        "umbral_ingreso": 1500
+    },
+
+    "carpetas": {
+        "datos": "datos",
+        "datos_api": "datos_api",
+        "datos_web": "datos_web",
+        "modelos": "modelos",
+        "salida": "salida"
+    },
+
+    "fuentes": {
+        "enaho": {
+            "nombre": "ENAHO panel 2021-2025, módulo 500 (INEI)",
+            "extraccion": "datos/enaho_variables_seleccionadas.parquet",
+            "sav": "datos/enaho01a-2021-2025-500-panel.sav",
+            "variables": [
+                "numper",
+                "p501_21", "p505_21", "p520_21", "p523_21", "p524a1_21",
+                "p501_22", "p505_22", "p520_22", "p523_22", "p524a1_22",
+                "p501_23", "p505_23", "p520_23", "p523_23", "p524a1_23",
+                "p501_24", "p505_24", "p520_24", "p523_24", "p524a1_24",
+                "p501_25", "p505_25", "p520_25", "p523_25", "p524a1_25",
+                "p522a_21", "p522a_22"
+            ]
+        },
+        "ipc_inei": {
+            "nombre": "Índice de Precios al Consumidor nacional (INEI)",
+            "url": "https://www.inei.gob.pe/media/MenuRecursivo/indices_tematicos/n02_indice-precios_al_consumidor-nivel_nacional_oct26_1.xlsx",
+            "instantanea": "datos_web/ipc_nacional_inei_20261112.xlsx",
+            "fecha_consulta": "2026-11-12",
+            "hoja": "Base Dic.2021",
+            "fila_encabezado": 3
+        },
+        "bcrp": {
+            "nombre": "Serie PM05217PA, IPC promedio anual (variación %), BCRP",
+            "serie": "PM05217PA",
+            "instantanea": "datos_api/bcrp_PM05217PA_20261115.json",
+            "tolerancia_pp": 1.0
+        }
+    },
+
+    "frecuencias_pago": {
+        "1": 30,
+        "2": 4.33,
+        "3": 2,
+        "4": 1
+    },
+
+    "columnas": {
+        "identificador": "numper",
+        "objetivo": "ingreso_superior_umbral",
+        "crudas": ["anio", "p501", "p505", "p520"],
+        "numericas": ["anio", "horas_habituales", "horas_no_informadas"],
+        "categoricas": ["condicion_laboral", "ocupacion"]
+    },
+
+    "variantes_comparadas": {
+        "avance_3": {
+            "crudas": ["anio", "p501", "p505"],
+            "numericas": ["anio"],
+            "categoricas": ["condicion_laboral", "grupo_ocupacional"]
+        },
+        "gran_grupo": {
+            "crudas": ["anio", "p501", "p505", "p520"],
+            "numericas": ["anio", "horas_habituales", "horas_no_informadas"],
+            "categoricas": ["condicion_laboral", "grupo_ocupacional"]
+        }
+    },
+
+    "modelo": {
+        "max_iter": 1000,
+        "random_state": 42,
+        "particiones": 5,
+        "min_casos_ocupacion": 30,
+        "archivo": "modelos/pipeline_clasificacion_financiera.joblib"
+    },
+
+    "controles": {
+        "filas_enaho": 342481,
+        "filas_longitudinal": 1712405,
+        "filas_poblacion": 123584,
+        "alcanzan_umbral": 53983,
+        "ingreso_nominal_total": 199943161.96,
+        "filas_entrenamiento": 89815,
+        "filas_prueba": 24771
+    },
+
+    "informe": {
+        "maximo_hallazgos": 5,
+        "umbral_relevancia": 0.5
+    },
+
+    "ia": {
+        "proveedor": "Gemini (Google)",
+        "modelo": "gemini-3.5-flash-lite",
+        "variable_entorno": "GEMINI_API_KEY",
+        "timeout_s": 60,
+        "reintentos": 1
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "fuente": "Banco Central de Reserva del Perú",
+    "serie": "PM05217PA",
+    "nombre_serie": "Índices promedio anual (variación porcentual) - IPC",
+    "fecha_consulta": "2026-11-15T21:32:07.306578",
+    "periodo_solicitado": "2021-2025",
+    "datos": {
+        "config": {
+            "title": "Índices promedio anual (variación porcentual)",
+            "series": [
+                {
+                    "name": "Índices promedio anual (variación porcentual) - IPC",
+                    "dec": "1"
+                }
+            ]
+        },
+        "periods": [
+            {
+                "name": "2021",
+                "values": [
+                    "3.97901478130127"
+                ]
+            },
+            {
+                "name": "2022",
+                "values": [
+                    "7.87723581915697"
+                ]
+            },
+            {
+                "name": "2023",
+                "values": [
+                    "6.26434064219153"
+                ]
+            },
+            {
+                "name": "2024",
+                "values": [
+                    "2.3506939187188"
+                ]
+            },
+            {
+                "name": "2025",
+                "values": [
+                    "1.5010872514741"
+                ]
+            }
+        ]
+    }
+}

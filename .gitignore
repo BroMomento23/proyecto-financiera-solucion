@@ -1,0 +1,23 @@
+# Entorno virtual local (no entregar)
+.venv/
+venv/
+env/
+
+# Archivo original de ENAHO: fuente completa de gran tamaño (ver README)
+datos/*.sav
+
+# Archivos temporales de Python, Jupyter y pytest
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+
+# Claves locales: nunca se suben
+.env
+.env.*
+!.env.example
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
